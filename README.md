@@ -1,0 +1,1 @@
+# -stanbul-ba-ak-ehir-bayramtepe-Ahmet-yasevi-caddesi-15inci-sokak-
